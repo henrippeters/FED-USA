@@ -1,10 +1,4 @@
-# Fontes e abrangência
-
-O Board of Governors organiza o Federal Reserve Act por seção. Para identificar o fundamento legal, consulte a seção e a referência ao U.S. Code quando indicada na página. Para regras de implementação, consulte o título 12, capítulo II, do CFR e verifique a data de efeitos da regra no Federal Register. [Federal Reserve Act](https://www.federalreserve.gov/aboutthefed/fract.htm) · [Regulamentos do Board](https://www.federalreserve.gov/supervisionreg/reglisting.htm) · [12 CFR, capítulo II](https://www.ecfr.gov/current/title-12/chapter-II) · [Federal Register](https://www.federalregister.gov/agencies/federal-reserve-system)
-
-A edição anual do CFR tem data de corte própria; o eCFR permite consultar versões por data. O inventário identifica separadamente as páginas do Board e as partes anuais arquivadas.
-
-## Documentos desta edição
+# Official sources
 
 - [Official title](https://www.federalreserve.gov/aboutthefed/officialtitle-preamble.htm)
 - [Section 1. Short title and definitions](https://www.federalreserve.gov/aboutthefed/section1.htm)
@@ -55,7 +49,7 @@ A edição anual do CFR tem data de corte própria; o eCFR permite consultar ver
 - [Section 29. Civil Money Penalty](https://www.federalreserve.gov/aboutthefed/section29.htm)
 - [Section 30. Saving clause](https://www.federalreserve.gov/aboutthefed/section30.htm)
 - [Section 31. Reservation of right to amend](https://www.federalreserve.gov/aboutthefed/section31.htm)
-- [Federal Reserve Act · índice oficial](https://www.federalreserve.gov/aboutthefed/fract.htm)
-- [Board regulations · índice oficial](https://www.federalreserve.gov/supervisionreg/reglisting.htm)
+- [Federal Reserve Act · official index](https://www.federalreserve.gov/aboutthefed/fract.htm)
+- [Board regulations · official index](https://www.federalreserve.gov/supervisionreg/reglisting.htm)
 - [Regulation J · Collection of Checks and Other Items and Funds Transfers](https://www.govinfo.gov/content/pkg/CFR-2025-title12-vol2/xml/CFR-2025-title12-vol2-part210.xml)
 - [Regulation T · Credit by Brokers and Dealers](https://www.govinfo.gov/content/pkg/CFR-2025-title12-vol3/xml/CFR-2025-title12-vol3-part220.xml)

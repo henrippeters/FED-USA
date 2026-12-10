@@ -1,7 +1,7 @@
 [
   {
     "titulo": "Official title",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/officialtitle-preamble.htm",
     "arquivo": "officialtitle-preamble.html",
     "sha256": "8d967f3c8117fb25ecc3faaec3a316f2a369cdbbcbbf2c77b4063b2dc78cac89",
@@ -11,7 +11,7 @@
   },
   {
     "titulo": "Section 1. Short title and definitions",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section1.htm",
     "arquivo": "section1.html",
     "sha256": "eec57bac26a6c027f4d4acd60139993e4cba97f96f3cba5377af44ddeb0119fb",
@@ -21,7 +21,7 @@
   },
   {
     "titulo": "Section 2. Federal Reserve Districts",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section2.htm",
     "arquivo": "section2.html",
     "sha256": "eff50c28dfdc3b3b844f72d8120a3129f956bea90e80bb1c46132565b08862eb",
@@ -31,7 +31,7 @@
   },
   {
     "titulo": "Section 2A. Monetary policy objectives",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section2a.htm",
     "arquivo": "section2a.html",
     "sha256": "e8100863464a43e2ecbd74d7d76efd99ad40ce9a41afcf54db8942f8c1e2e8a2",
@@ -41,7 +41,7 @@
   },
   {
     "titulo": "Section 2B. Appearances Before and Reports to the Congress",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section2b.htm",
     "arquivo": "section2b.html",
     "sha256": "1f5a65a7b57f17c46df894dedf81f28fb2ec9d7a28eae6ed1c0d6abd736244b7",
@@ -51,7 +51,7 @@
   },
   {
     "titulo": "Section 3. Branch Offices",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section3.htm",
     "arquivo": "section3.html",
     "sha256": "b54be08160fb1a5b5512c57af969b42343e88416f9131e2910f0040772d25f41",
@@ -61,7 +61,7 @@
   },
   {
     "titulo": "Section 4. Federal Reserve Banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section4.htm",
     "arquivo": "section4.html",
     "sha256": "c436396685c8c1341748e1edd11226c66efc3a9ad8844775cb83616ab55500db",
@@ -71,7 +71,7 @@
   },
   {
     "titulo": "Section 5. Stock Issues; Increase and Decrease of Capital",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section5.htm",
     "arquivo": "section5.html",
     "sha256": "b32751405abec8d31ac65cf38517370954ef4f782eb55eaf337cb4acd8723668",
@@ -81,7 +81,7 @@
   },
   {
     "titulo": "Section 6. Insolvency of member banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section6.htm",
     "arquivo": "section6.html",
     "sha256": "afb5e9b8e3f8c89b57c02012f3eb0821c54841578d948bbc3a438284d5738ac3",
@@ -91,7 +91,7 @@
   },
   {
     "titulo": "Section 7. Division of Earnings",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section7.htm",
     "arquivo": "section7.html",
     "sha256": "9f772de2d7f24368ff8e9a1714939b9eb44766e2f0163d055c0605f3cc14ef8f",
@@ -101,7 +101,7 @@
   },
   {
     "titulo": "Section 8. Conversion of state banks into national banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section8.htm",
     "arquivo": "section8.html",
     "sha256": "4a2ea1db88882d1ac7e39b7e69c041ac46cca0d503f8f21b0300731a6d7b93db",
@@ -111,7 +111,7 @@
   },
   {
     "titulo": "Section 9. State Banks as Members",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section9.htm",
     "arquivo": "section9.html",
     "sha256": "fd33ba7f232e54d9479e847e9a6c9a4cd65c0627ab85d53619e0d350aaa3e228",
@@ -121,7 +121,7 @@
   },
   {
     "titulo": "Section 9A. Participation in lotteries prohibited",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section9a.htm",
     "arquivo": "section9a.html",
     "sha256": "91a7e1791bf21ca937234a11aee82f02255c300f7eef8ee6dd6e6b95df203b72",
@@ -131,7 +131,7 @@
   },
   {
     "titulo": "Section 9B. Resolution of Clearing Banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section9b.htm",
     "arquivo": "section9b.html",
     "sha256": "68f5f1d1b0ca9614c91b51304a33d713e3b80d3b2cadc268d5d50c522c428a3a",
@@ -141,7 +141,7 @@
   },
   {
     "titulo": "Section 10. Board of Governors of the Federal Reserve System",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section10.htm",
     "arquivo": "section10.html",
     "sha256": "574f5127351cd3c342f80ef67013dcf5e66c4f0ea312e5bd852821f459b20599",
@@ -151,7 +151,7 @@
   },
   {
     "titulo": "Section 10A. Emergency advances to groups of member banks*",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section10a.htm",
     "arquivo": "section10a.html",
     "sha256": "956fd8ec4b9e108be9e86d330941b064725cd35e6837e03aa07cd23ad3f21048",
@@ -161,7 +161,7 @@
   },
   {
     "titulo": "Section 10B. Advances to Individual Member Banks*",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section10b.htm",
     "arquivo": "section10b.html",
     "sha256": "7367e2dbfb4a8b537aaca5f11ca9699f70dffa8dbaa748ff2856a5ba7d183273",
@@ -171,7 +171,7 @@
   },
   {
     "titulo": "Section 11. Powers of Board of Governors of the Federal Reserve System",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section11.htm",
     "arquivo": "section11.html",
     "sha256": "2ef28a30fc9b104e777557460f2d99e43cd57dd475bee73a0dd670279b965f87",
@@ -181,7 +181,7 @@
   },
   {
     "titulo": "Section 11A. Pricing of Services",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section11a.htm",
     "arquivo": "section11a.html",
     "sha256": "ab08e18bd105a9f8e00461de57f4415af6672c6209e475cd7db4504979e1b5b7",
@@ -191,7 +191,7 @@
   },
   {
     "titulo": "Section 11B. Annual Independent Audits of Federal Reserve Banks and Board",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section11b.htm",
     "arquivo": "section11b.html",
     "sha256": "b0c04f32439a634fc8629a26ec61d19609038a0a1f2eb9a9641dbc29d4ea9f2e",
@@ -201,7 +201,7 @@
   },
   {
     "titulo": "Section 11C. Master Account and Services Database",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section11c.htm",
     "arquivo": "section11c.html",
     "sha256": "8efd47b58b9a6b2e9c1dfaaa45586eeff04a70ecd01cf1fa51bfe9f01d3b3e8d",
@@ -211,7 +211,7 @@
   },
   {
     "titulo": "Section 12. Federal Advisory Council",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section12.htm",
     "arquivo": "section12.html",
     "sha256": "8339b668679f0f41a006c8bd6bc4001bc95bc0c4bdbecdf288c370596edf46ae",
@@ -221,7 +221,7 @@
   },
   {
     "titulo": "Section 12A. Federal Open Market Committee",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section12a.htm",
     "arquivo": "section12a.html",
     "sha256": "25fc35632626f5831cce83c9936ff488d1c3cc63f1bbf7d04707efed7cafb0c8",
@@ -231,7 +231,7 @@
   },
   {
     "titulo": "Section 13. Powers of Federal Reserve Banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section13.htm",
     "arquivo": "section13.html",
     "sha256": "4625a04c91deee72f9c177f8acf5d587d0bd00756d319100a616be914b40dc3d",
@@ -241,7 +241,7 @@
   },
   {
     "titulo": "Section 13A.* Discount of agricultural paper",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section13a.htm",
     "arquivo": "section13a.html",
     "sha256": "14868b3d10338a998762e30cd9f330556b870f20d0df78a21b06a54c63accd85",
@@ -251,7 +251,7 @@
   },
   {
     "titulo": "Section 14. Open-Market Operations",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section14.htm",
     "arquivo": "section14.html",
     "sha256": "f78b4a9c8f7d3052abd379a06a8db884fefe96bf95c5bcb511db168ed2e4ca60",
@@ -261,7 +261,7 @@
   },
   {
     "titulo": "Section 15. Government Deposits",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section15.htm",
     "arquivo": "section15.html",
     "sha256": "a749b999793d659fe7ecdcbb0a96ddf78ad7c35faf171d1186c81aefd523707c",
@@ -271,7 +271,7 @@
   },
   {
     "titulo": "Section 16. Note Issues",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section16.htm",
     "arquivo": "section16.html",
     "sha256": "4eeb13f552e2d642308288cf49989458fd8e2b3fba1bba744248860ee53481f3",
@@ -281,7 +281,7 @@
   },
   {
     "titulo": "Section 17. Deposit of bonds by national banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section17.htm",
     "arquivo": "section17.html",
     "sha256": "c33dd8361106dee491902da5778b90e472a9e27b795514ff6791d3c327a9225d",
@@ -291,7 +291,7 @@
   },
   {
     "titulo": "Section 18. Refunding Bonds",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section18.htm",
     "arquivo": "section18.html",
     "sha256": "9bf33480be3790d8eccbabab1d27fd1bf2a61e8d85c3d21ea50a1bb155cd80ca",
@@ -301,7 +301,7 @@
   },
   {
     "titulo": "Section 19. Bank Reserves",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section19.htm",
     "arquivo": "section19.html",
     "sha256": "8268c6fab15cbf4b5b6006481769fddadbe2b545ce2b2a0682f2967c2c2d4222",
@@ -311,7 +311,7 @@
   },
   {
     "titulo": "Section 20. National bank notes redemption fund as reserve",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section20.htm",
     "arquivo": "section20.html",
     "sha256": "3c0bbe473f1b15fb9e285e03ab215e0b2fb1b380c62cbf8440ca9277b79e3f2b",
@@ -321,7 +321,7 @@
   },
   {
     "titulo": "Section 21. Bank Examinations",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section21.htm",
     "arquivo": "section21.html",
     "sha256": "b8bc1138084d9eaa171ec112d95a12814e5a970b4361b8754ca06ddd921b33ed",
@@ -331,7 +331,7 @@
   },
   {
     "titulo": "Section 22. Offenses of examiners, member banks, officers, and directors",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section22.htm",
     "arquivo": "section22.html",
     "sha256": "6523b6182a468ab289ccd9cd25619cd6aa2564b2eb43a15bf5c4ad473ff2aa36",
@@ -341,7 +341,7 @@
   },
   {
     "titulo": "Section 23. Interbank Liabilities*",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section23.htm",
     "arquivo": "section23.html",
     "sha256": "765038f84c6d53968e1aa2d6d4a05d0163a4cfdce3bee2315b01ea1499969617",
@@ -351,7 +351,7 @@
   },
   {
     "titulo": "Section 23A. Relations with affiliates",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section23a.htm",
     "arquivo": "section23a.html",
     "sha256": "808a9796bf49370242c6ee0050375ff1a4bed77f7b746ef28141f10349efb23e",
@@ -361,7 +361,7 @@
   },
   {
     "titulo": "Section 23B. Restrictions on Transactions with Affiliates",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section23b.htm",
     "arquivo": "section23b.html",
     "sha256": "dcf24edcffc8b0574ed9c31f8255bb864d5b2b1ec052bd27455e02e2d648a9c0",
@@ -371,7 +371,7 @@
   },
   {
     "titulo": "Section 24. Real Estate Loans",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section24.htm",
     "arquivo": "section24.html",
     "sha256": "2b63569c7935daee872f1a9704d7e1a93474c045627bb3e9e8353f9e3f585b81",
@@ -381,7 +381,7 @@
   },
   {
     "titulo": "Section 24A. Investment in Bank Premises or Stock of Corporation Holding Premises",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section24a.htm",
     "arquivo": "section24a.html",
     "sha256": "efe51b0b25bff18d6c64bd3958d7fcbe75fada12bb48e02c36ea525c0401584d",
@@ -391,7 +391,7 @@
   },
   {
     "titulo": "Section 25. Foreign Branches",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section25.htm",
     "arquivo": "section25.html",
     "sha256": "eab6d64f6490d3bb3ef27414fb634b7c199c8275a193d9d0e853387aeaaf56e9",
@@ -401,7 +401,7 @@
   },
   {
     "titulo": "Section 25A. Banking Corporations Authorized to Do Foreign Banking Business*",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section25a.htm",
     "arquivo": "section25a.html",
     "sha256": "401aee96113245fc4e518226dc979fdfecac5df5757f70b316d9e500d2310bf5",
@@ -411,7 +411,7 @@
   },
   {
     "titulo": "Section 25B. Jurisdiction of suits*",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section25b.htm",
     "arquivo": "section25b.html",
     "sha256": "becde5da234e8326f2fac2609d5660023335e16b8fb2246d137d8b9a2798ef80",
@@ -421,7 +421,7 @@
   },
   {
     "titulo": "Section 25C. Potential Liability on Foreign Accounts",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section25c.htm",
     "arquivo": "section25c.html",
     "sha256": "b78824d604e03375a98dbce013ece85b937c55b56685a4020f80e5f11294b31b",
@@ -431,7 +431,7 @@
   },
   {
     "titulo": "Section 26. [Repealed]",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section26.htm",
     "arquivo": "section26.html",
     "sha256": "d89d5a53176e562b4dbf970572865c225e598f38875272dd172de46eeeb1cb50",
@@ -441,7 +441,7 @@
   },
   {
     "titulo": "Section 27. Tax on national bank notes",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section27.htm",
     "arquivo": "section27.html",
     "sha256": "68060ce667cf597c871c6384ec6f3c08758403c7807c0c5e4bbc36743ffb15b2",
@@ -451,7 +451,7 @@
   },
   {
     "titulo": "Section 28. Reduction of capital of national banks",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section28.htm",
     "arquivo": "section28.html",
     "sha256": "ffedad51793e5489a4b5e09a1fa357cab70c44c1761fc5afd3a4569863ddfe8b",
@@ -461,7 +461,7 @@
   },
   {
     "titulo": "Section 29. Civil Money Penalty",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section29.htm",
     "arquivo": "section29.html",
     "sha256": "903eabf813d7e65ae022fd5e10e8483f9add87a25ac87b75ea2a370cda93abdb",
@@ -471,7 +471,7 @@
   },
   {
     "titulo": "Section 30. Saving clause",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section30.htm",
     "arquivo": "section30.html",
     "sha256": "d13b842736aa2391a55168adf3f43b3de046174d609812d5a6140abce988a4bc",
@@ -481,7 +481,7 @@
   },
   {
     "titulo": "Section 31. Reservation of right to amend",
-    "classe": "Federal Reserve Act · seção",
+    "classe": "Federal Reserve Act section",
     "url": "https://www.federalreserve.gov/aboutthefed/section31.htm",
     "arquivo": "section31.html",
     "sha256": "13712fc7c086ba2ffb5ee07319a02103c2344fcc86bd0e8a173dcbee222588de",
@@ -490,8 +490,8 @@
     "edicao": null
   },
   {
-    "titulo": "Federal Reserve Act · índice oficial",
-    "classe": "índice do Board",
+    "titulo": "Federal Reserve Act · official index",
+    "classe": "Board index",
     "url": "https://www.federalreserve.gov/aboutthefed/fract.htm",
     "arquivo": "federal-reserve-act.html",
     "sha256": "7063c4b50318054fd59d93ea3e09b97e582c14b7c8816804620cce82d65b13cf",
@@ -500,8 +500,8 @@
     "edicao": null
   },
   {
-    "titulo": "Board regulations · índice oficial",
-    "classe": "índice regulatório do Board",
+    "titulo": "Board regulations · official index",
+    "classe": "Board regulations index",
     "url": "https://www.federalreserve.gov/supervisionreg/reglisting.htm",
     "arquivo": "regulations.html",
     "sha256": "541f9cd2501017e1bfe1b8f465f6d24684c8c4639e1faf37613190f7d26608ff",
@@ -511,22 +511,22 @@
   },
   {
     "titulo": "Regulation J · Collection of Checks and Other Items and Funds Transfers",
-    "classe": "CFR histórico · edição anual",
+    "classe": "Historical CFR · annual edition",
     "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title12-vol2/xml/CFR-2025-title12-vol2-part210.xml",
     "arquivo": "CFR-2025-title12-vol2-part210.xml",
     "sha256": "62b628fd49fb4dbc71af3f0bf3776c3b86d637111a9827711b1b5d8b4abe7c7e",
     "bytes": 283585,
     "coletado_em": "2026-12-03T13:14:29.607384+00:00",
-    "edicao": "CFR, edição anual de 2025"
+    "edicao": "CFR, 2025 annual edition"
   },
   {
     "titulo": "Regulation T · Credit by Brokers and Dealers",
-    "classe": "CFR histórico · edição anual",
+    "classe": "Historical CFR · annual edition",
     "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title12-vol3/xml/CFR-2025-title12-vol3-part220.xml",
     "arquivo": "CFR-2025-title12-vol3-part220.xml",
     "sha256": "fda1101ef71d537fe832e5f2c375590db5d42639dada6419b0d980ef3ef0c0a2",
     "bytes": 149177,
     "coletado_em": "2026-12-03T13:15:10.156245+00:00",
-    "edicao": "CFR, edição anual de 2025"
+    "edicao": "CFR, 2025 annual edition"
   }
 ]

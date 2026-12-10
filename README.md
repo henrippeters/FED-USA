@@ -1,7 +1,5 @@
-# Federal Reserve
+# United States Federal Reserve
 
-Federal Reserve Act por seção, catálogo de regulamentos do Board e referências às publicações federais de regulamentação bancária e de pagamentos.
+Federal Reserve Act and selected regulations in Title 12 of the Code of Federal Regulations. The catalog also identifies the Board’s official source indexes.
 
-[Guia de fontes e cobertura](FONTES.md) · [Inventário dos arquivos](catalogo.json) · [Documentos oficiais para download](documentos-oficiais.zip)
-
-O inventário indica a URL de origem, o momento da coleta e o SHA-256 de cada arquivo. A data da coleta identifica esta edição do acervo. Para uma pesquisa histórica, verifique a versão e a data de efeitos aplicáveis ao fato pesquisado.
+[Official documents](documentos-oficiais.zip) · [Source list](FONTES.md) · [Archive manifest](catalogo.json)
